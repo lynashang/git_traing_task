@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ioctl.h": "c",
+			"pthread.h": "c"
+		}
+	}
+}
